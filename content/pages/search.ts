@@ -408,6 +408,35 @@ export const searchPages: PageData[] = [
           'SEO still matters. It is the foundation AI engines build on. But being visible now also means being understood: clear facts about what you do, content that answers real questions, and credible mentions elsewhere on the web.',
         ],
       },
+      {
+        kind: 'list',
+        eyebrow: 'Why it matters now',
+        title: 'The shift is already here.',
+        intro: 'Independent research on how search is changing.',
+        items: [
+          {
+            title: 'AI answers are becoming the default',
+            body: 'Google AI Overviews went from appearing on 15% of searches to 43% in a year, and searches are getting longer and more conversational.',
+            meta: 'Similarweb, via TechCrunch, Jul 2026',
+            href: 'https://techcrunch.com/2026/07/27/googles-ai-search-is-rapidly-becoming-the-default-new-data-shows/',
+            external: true,
+          },
+          {
+            title: 'AI is sending real visitors',
+            body: 'Referral traffic from ChatGPT grew 206% from January 2025 to January 2026, but most of it goes to a small set of sites.',
+            meta: 'Search Engine Land, 2026',
+            href: 'https://searchengineland.com/chatgpt-traffic-google-study-473811',
+            external: true,
+          },
+          {
+            title: 'It is not just ChatGPT',
+            body: 'ChatGPT still sends most AI referral traffic, but its share is falling as Gemini, Perplexity, Copilot and Claude grow.',
+            meta: 'SE Ranking, 2026',
+            href: 'https://seranking.com/blog/ai-traffic-research-study/',
+            external: true,
+          },
+        ],
+      },
       process,
       {
         kind: 'list',
@@ -425,6 +454,19 @@ export const searchPages: PageData[] = [
           { title: 'SEO', body: 'The foundation AI search is built on.', href: '/search-visibility/seo' },
           { title: 'Local search', body: 'Maps, profiles and reviews for businesses with locations.', href: '/search-visibility/local-seo' },
           { title: 'Ecommerce', body: 'Product visibility in search and AI shopping answers.', href: '/search-visibility/ecommerce' },
+        ],
+      },
+      {
+        kind: 'steps',
+        eyebrow: 'Why AIEconomy',
+        title: 'Not another dashboard.',
+        intro: 'Most AI visibility tools show you a chart and leave the work to you. We do the work.',
+        items: [
+          { title: 'Done for you', body: 'We find the gaps and fix them: technical, content, citations and PR. You do not need to hire a GEO specialist.' },
+          { title: 'Accuracy first', body: 'Every question is asked more than once on every engine, so the results reflect what customers really see.' },
+          { title: 'AI and SEO together', body: 'One view of AI answers and Google, because SEO is still the backbone of AI search.' },
+          { title: 'Plain English', body: 'Reports that tell you what changed and what to do next, written for people who run businesses.' },
+          { title: 'Agency roots', body: 'More than a decade of SEO, content and digital PR behind every recommendation.' },
         ],
       },
       {
