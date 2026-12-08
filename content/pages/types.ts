@@ -18,5 +18,5 @@ export type PageData = {
   headline: string;
   intro: string;
   sections: Section[];
-  cta?: { title: string; body?: string; label: string; href: string };
+  cta?: { title: string; body?: string; label: string; href: string; secondary?: { label: string; href: string } };
 };

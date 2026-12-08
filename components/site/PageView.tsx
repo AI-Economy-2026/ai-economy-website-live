@@ -150,13 +150,21 @@ export function Cta({ cta }: { cta: NonNullable<PageData['cta']> }) {
       <div className="mx-auto max-w-[1100px] px-6 py-24 md:py-32">
         <h2 className="max-w-[18ch] text-[clamp(2.25rem,5vw,4rem)] font-bold leading-[1.05] tracking-[-0.04em]">{cta.title}</h2>
         {cta.body && <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/60">{cta.body}</p>}
-        <Link
-          href={cta.href}
-          className="mt-10 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-[15px] font-medium text-black transition hover:bg-white/85"
-        >
-          {cta.label}
-          <ChevronRight className="h-4 w-4" />
-        </Link>
+        <div className="mt-10 flex flex-wrap items-center gap-6">
+          <Link
+            href={cta.href}
+            className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-[15px] font-medium text-black transition hover:bg-white/85"
+          >
+            {cta.label}
+            <ChevronRight className="h-4 w-4" />
+          </Link>
+          {cta.secondary && (
+            <Link href={cta.secondary.href} className="inline-flex items-center gap-1 text-[15px] font-medium text-white/80 hover:text-white">
+              {cta.secondary.label}
+              <ChevronRight className="h-4 w-4" />
+            </Link>
+          )}
+        </div>
       </div>
     </section>
   );

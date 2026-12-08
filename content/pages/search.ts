@@ -379,32 +379,6 @@ const services: Service[] = [
       ],
     },
   },
-  {
-    slug: 'ai-ads',
-    name: 'AI ads',
-    metaTitle: 'ChatGPT ads and AI advertising management | AIEconomy',
-    description: 'ChatGPT ads and AI advertising, planned and managed: strategy, creative, tracking and optimisation, joined up with your AI search visibility.',
-    headline: 'Advertise where people now ask.',
-    intro: 'ChatGPT now carries ads, and other AI platforms are following. We plan, set up and manage AI ad campaigns, joined up with your organic AI search visibility so the two work together.',
-    statement: {
-      title: 'Paid and organic, finally in one plan.',
-      body: [
-        'AI ads are new, and the rules are still settling. Ads sit alongside answers, which means the message has to fit the conversation, not interrupt it.',
-        'Paid placements do not buy your way into the organic answer. That is why we run ads alongside search visibility work, so you show up in both places for the questions that matter.',
-      ],
-    },
-    list: {
-      eyebrow: 'What we manage',
-      title: 'Campaigns, end to end.',
-      items: [
-        { title: 'Strategy', body: 'Which conversations to appear in, and what to say there.' },
-        { title: 'Account setup', body: 'Ads Manager, tracking and conversion measurement done properly.' },
-        { title: 'Creative', body: 'Ad copy written for a conversational setting.' },
-        { title: 'Optimisation and reporting', body: 'Ongoing tuning, and reporting on what it returns.', href: '/search-visibility/reporting' },
-        { title: 'Search and social ads', body: 'Google, Meta, LinkedIn and more, through Balmer.', href: '/balmer/digital-advertising' },
-      ],
-    },
-  },
 ];
 
 const servicePages: PageData[] = services.map((s) => ({
@@ -629,5 +603,79 @@ export const searchPages: PageData[] = [
     cta: talk,
   },
   ...servicePages,
+  {
+    path: '/search-visibility/ai-ads',
+    group: 'search',
+    metaTitle: 'ChatGPT ads and AI advertising management | AIEconomy',
+    description: 'ChatGPT ads and AI advertising, planned and managed by a team with over a decade in paid media: strategy, creative, tracking and optimisation, joined up with AI search visibility.',
+    eyebrow: 'AI ads',
+    headline: 'Advertise where people now ask.',
+    intro: 'ChatGPT now carries ads, and other AI platforms will follow. We have run paid search and social for clients for over a decade. Now we plan, set up and manage AI ad campaigns, joined up with your organic AI visibility.',
+    sections: [
+      {
+        kind: 'statement',
+        eyebrow: 'Why now',
+        title: 'Early movers learn the channel first.',
+        body: [
+          'AI ads are new and the rules are still settling. The businesses that start now build the know-how, the data and the creative that work, before the space gets crowded.',
+          'Ads sit alongside answers, so the message has to fit the conversation. That is a different skill from search or social, and it is one we are building with our clients.',
+        ],
+      },
+      {
+        kind: 'list',
+        eyebrow: 'What is included',
+        title: 'Campaigns, end to end.',
+        items: [
+          { title: 'Campaign strategy', body: 'Which conversations to appear in, for which audiences, and what to say.' },
+          { title: 'Account setup and tracking', body: 'Ads Manager, conversion tracking and analytics connected properly from day one.' },
+          { title: 'Ad creative and landing pages', body: 'Copy written for a conversational setting, and pages that convert the click.' },
+          { title: 'Budget and bidding', body: 'Spend managed against the results that matter to you.' },
+          { title: 'Ongoing optimisation', body: 'Regular testing and tuning as the platform evolves.' },
+          { title: 'Reporting', body: 'Plain-English reporting alongside your search, social and AI visibility.', href: '/search-visibility/reporting' },
+        ],
+      },
+      {
+        kind: 'steps',
+        eyebrow: 'Why AIEconomy',
+        title: 'Paid and organic in one plan.',
+        intro: 'Ads do not buy your way into the organic answer. The best results come from doing both.',
+        items: [
+          { title: 'A decade of paid media', body: 'Google, Meta, LinkedIn, TikTok, YouTube and Baidu campaigns run through Balmer Agency.', href: '/balmer/digital-advertising' },
+          { title: 'AI search specialists', body: 'We already track how AI answers your customers, so we know which conversations matter.', href: '/search-visibility/prompt-tracking' },
+          { title: 'One team, one view', body: 'Ads, organic AI visibility and SEO planned and reported together.' },
+          { title: 'Plain English', body: 'No jargon, no vanity metrics. What it cost, what it returned, what we do next.' },
+        ],
+      },
+      {
+        kind: 'list',
+        eyebrow: 'Good fit',
+        title: 'Who it is for.',
+        items: [
+          { title: 'Businesses already running Google or Meta ads', body: 'Add AI as a channel, with the same tracking and reporting.' },
+          { title: 'Considered purchases', body: 'Services and products people research and compare before buying.' },
+          { title: 'Brands investing in AI visibility', body: 'Back up the organic work with paid presence while it builds.' },
+        ],
+      },
+      {
+        kind: 'faq',
+        title: 'Questions',
+        items: [
+          { q: 'What are ChatGPT ads?', a: 'Paid placements shown inside ChatGPT conversations, managed through OpenAI’s Ads Manager. They appear alongside answers, not inside them.' },
+          { q: 'Will ads get us into ChatGPT’s answers?', a: 'No. Ads and organic answers are separate. To appear in the answers themselves you need search visibility work, which we also do.' },
+          { q: 'Is ad spend included?', a: 'No. Ad spend is paid to the platform directly. Our fee covers strategy, setup and management.' },
+          { q: 'Can I run ChatGPT ads in my country?', a: 'Availability is rolling out by market and category. Join the waitlist and we will tell you when it makes sense for you.' },
+          { q: 'Do they work with our Google and Meta ads?', a: 'Yes. We plan them together, so budgets and messages support each other.' },
+        ],
+      },
+    ],
+    cta: {
+      title: 'Get in early.',
+      body: 'Join the waitlist and we will let you know when AI ads are a fit for your business. Or tell us what you are planning now.',
+      label: 'Join the waitlist',
+      href: '/contact?enquiry=ai-ads-waitlist',
+      secondary: { label: 'Enquire', href: '/contact?enquiry=ai-ads' },
+    },
+  },
+
   ...industryPages,
 ];
