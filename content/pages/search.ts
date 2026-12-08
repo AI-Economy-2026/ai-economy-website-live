@@ -353,6 +353,58 @@ const services: Service[] = [
       ],
     },
   },
+  {
+    slug: 'ai-shopping',
+    name: 'AI shopping visibility',
+    metaTitle: 'AI shopping visibility | ChatGPT Shopping, Google AI Mode, Perplexity | AIEconomy',
+    description: 'Get your products recommended in ChatGPT Shopping, Google AI Mode and Perplexity: product feeds, structured data, crawler access and reviews.',
+    headline: 'Get your products into AI shopping answers.',
+    intro: 'Shoppers now ask AI what to buy and get product cards back, with prices, reviews and stores. We make sure your products are in the running in ChatGPT, Google AI Mode and Perplexity.',
+    statement: {
+      title: 'Your product data is your shop window.',
+      body: [
+        'AI shopping answers draw on product feeds, your product pages and what others say about you. If your feed is missing, out of date or does not match your site, your products can simply drop out.',
+        'Each platform works a little differently. ChatGPT, Google AI Mode and Perplexity all lean on structured product data, so getting the feed and the site right does double duty.',
+      ],
+    },
+    list: {
+      eyebrow: 'What we do',
+      title: 'From feed to recommendation.',
+      items: [
+        { title: 'Product feeds', body: 'Clean, complete feeds for each AI platform and Google Merchant Center.' },
+        { title: 'Product pages and schema', body: 'Pages that match the feed, with the structured data AI expects.' },
+        { title: 'Crawler access', body: 'Shopping and search crawlers allowed in, so your catalogue can be read.', href: '/search-visibility/site-readiness' },
+        { title: 'Reviews and comparisons', body: 'The third-party proof AI uses to choose between products.', href: '/search-visibility/citations' },
+        { title: 'Shopping tracking', body: 'Which of your products appear, for which questions, and against whom.', href: '/search-visibility/prompt-tracking' },
+      ],
+    },
+  },
+  {
+    slug: 'ai-ads',
+    name: 'AI ads',
+    metaTitle: 'ChatGPT ads and AI advertising management | AIEconomy',
+    description: 'ChatGPT ads and AI advertising, planned and managed: strategy, creative, tracking and optimisation, joined up with your AI search visibility.',
+    headline: 'Advertise where people now ask.',
+    intro: 'ChatGPT now carries ads, and other AI platforms are following. We plan, set up and manage AI ad campaigns, joined up with your organic AI search visibility so the two work together.',
+    statement: {
+      title: 'Paid and organic, finally in one plan.',
+      body: [
+        'AI ads are new, and the rules are still settling. Ads sit alongside answers, which means the message has to fit the conversation, not interrupt it.',
+        'Paid placements do not buy your way into the organic answer. That is why we run ads alongside search visibility work, so you show up in both places for the questions that matter.',
+      ],
+    },
+    list: {
+      eyebrow: 'What we manage',
+      title: 'Campaigns, end to end.',
+      items: [
+        { title: 'Strategy', body: 'Which conversations to appear in, and what to say there.' },
+        { title: 'Account setup', body: 'Ads Manager, tracking and conversion measurement done properly.' },
+        { title: 'Creative', body: 'Ad copy written for a conversational setting.' },
+        { title: 'Optimisation and reporting', body: 'Ongoing tuning, and reporting on what it returns.', href: '/search-visibility/reporting' },
+        { title: 'Search and social ads', body: 'Google, Meta, LinkedIn and more, through Balmer.', href: '/balmer/digital-advertising' },
+      ],
+    },
+  },
 ];
 
 const servicePages: PageData[] = services.map((s) => ({
@@ -453,6 +505,8 @@ export const searchPages: PageData[] = [
           { title: 'Reporting', body: 'Plain-English reporting across AI answers and SEO.', href: '/search-visibility/reporting' },
           { title: 'SEO', body: 'The foundation AI search is built on.', href: '/search-visibility/seo' },
           { title: 'Local search', body: 'Maps, profiles and reviews for businesses with locations.', href: '/search-visibility/local-seo' },
+          { title: 'AI shopping', body: 'Your products in ChatGPT Shopping, Google AI Mode and Perplexity.', href: '/search-visibility/ai-shopping' },
+          { title: 'AI ads', body: 'ChatGPT ads and AI advertising, joined up with organic.', href: '/search-visibility/ai-ads' },
           { title: 'Ecommerce', body: 'Product visibility in search and AI shopping answers.', href: '/search-visibility/ecommerce' },
         ],
       },
