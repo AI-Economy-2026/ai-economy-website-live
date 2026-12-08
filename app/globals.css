@@ -173,3 +173,6 @@ html {
   box-shadow: 0 4px 16px hsl(0 0% 0% / 0.08);
   border-color: hsl(240 6% 78%);
 }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

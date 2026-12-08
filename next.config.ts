@@ -3,6 +3,8 @@ import type { NextConfig } from "next";
 const toolkitProxyUrl = "https://toolkit.rankco.ai";
 
 const nextConfig: NextConfig = {
+  // Trailing slashes are handled in middleware so old Balmer URLs redirect in one hop.
+  skipTrailingSlashRedirect: true,
   async rewrites() {
     return [
       {

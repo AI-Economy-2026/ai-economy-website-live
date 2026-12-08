@@ -18,7 +18,7 @@ import {
 } from '@/content/homepage';
 import { footerSections, siteConfig } from '@/content/site';
 import { NavSocialBar } from '@/components/homepage/NavSocialBar';
-import { SiteNav } from '@/components/homepage/SiteNav';
+import { GlobalNav } from '@/components/site/GlobalNav';
 import { ProductCard } from '@/components/homepage/ProductCard';
 import { MeetSarahVideo } from '@/components/homepage/MeetSarahVideo';
 import { SocialIcon } from '@/components/homepage/SocialIcon';
@@ -37,7 +37,7 @@ export default function HomePage() {
   return (
     <div id="top" className="min-h-screen bg-white text-[#111111]">
       <NavSocialBar />
-      <SiteNav />
+      <GlobalNav offsetTop />
 
       <main>
         <section className="mx-auto grid max-w-[1200px] grid-cols-1 gap-14 px-6 pb-20 pt-44 md:px-12 md:grid-cols-[1.2fr_0.88fr] md:items-center">
