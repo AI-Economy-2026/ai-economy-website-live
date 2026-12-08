@@ -182,7 +182,15 @@ export function PageView({ page, children }: { page: PageData; children?: React.
         </section>
       ))}
       {children}
-      {page.cta && <Cta cta={page.cta} />}
+      {page.cta && (
+        <Cta
+          cta={
+            page.cta.href === '/contact'
+              ? { ...page.cta, href: `/contact?enquiry=${page.path.split('/').filter(Boolean).join('-')}` }
+              : page.cta
+          }
+        />
+      )}
     </Shell>
   );
 }
