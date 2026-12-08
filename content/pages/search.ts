@@ -136,6 +136,241 @@ const industries: Industry[] = [
   },
 ];
 
+type Service = {
+  slug: string;
+  name: string;
+  metaTitle: string;
+  description: string;
+  headline: string;
+  intro: string;
+  statement: { title: string; body: string[] };
+  list: { eyebrow: string; title: string; items: { title: string; body: string; href?: string }[] };
+};
+
+const services: Service[] = [
+  {
+    slug: 'ai-search-audit',
+    name: 'AI search audit',
+    metaTitle: 'AI search audit | What ChatGPT and Google AI say about you | AIEconomy',
+    description: 'An AI search visibility audit: what ChatGPT, Gemini, Claude, Perplexity and Google AI say about your business, who they recommend instead, and what to fix.',
+    headline: 'Find out what AI says about you.',
+    intro: 'We ask the questions your customers ask, across ChatGPT, Gemini, Claude, Perplexity and Google AI, and show you exactly where you appear, where you do not, and who gets named instead.',
+    statement: {
+      title: 'Accuracy comes first.',
+      body: [
+        'AI answers vary from one ask to the next. So we ask every question more than once, on every engine, and report what holds up, not a lucky one-off.',
+        'You get your AI search visibility alongside your Google rankings, because the two are connected. Then a clear list of what to do next.',
+      ],
+    },
+    list: {
+      eyebrow: 'What the audit covers',
+      title: 'The full picture.',
+      items: [
+        { title: 'AI search visibility', body: 'How often AI names you for the questions that matter.' },
+        { title: 'Competitors', body: 'Who is recommended in your place.', href: '/search-visibility/competitor-visibility' },
+        { title: 'Sentiment and accuracy', body: 'Whether AI describes you correctly and fairly.' },
+        { title: 'Sources', body: 'The sites AI relies on when it answers.', href: '/search-visibility/citations' },
+        { title: 'Site readiness', body: 'Whether your website is set up for AI.', href: '/search-visibility/site-readiness' },
+        { title: 'SEO', body: 'Rankings, keywords and backlinks alongside AI.', href: '/search-visibility/seo' },
+      ],
+    },
+  },
+  {
+    slug: 'site-readiness',
+    name: 'Site readiness',
+    metaTitle: 'AI site readiness | Is your website ready for AI search? | AIEconomy',
+    description: 'Check whether AI crawlers can reach, read and trust your website: crawler access, structure, schema, speed and content clarity.',
+    headline: 'Is your website ready for AI?',
+    intro: 'Plenty of good businesses are invisible to AI for a simple reason: their website blocks AI crawlers, hides its key facts or is hard for machines to read. We find it and fix it.',
+    statement: {
+      title: 'If AI cannot read it, AI cannot recommend it.',
+      body: [
+        'AI engines read websites differently from people. Content loaded by scripts, missing structured data or a robots file that turns crawlers away can all mean you are left out.',
+        'Site readiness is usually the quickest win in search visibility. It is often a handful of technical fixes.',
+      ],
+    },
+    list: {
+      eyebrow: 'What we check',
+      title: 'Readiness, line by line.',
+      items: [
+        { title: 'Crawler access', body: 'Whether AI crawlers are allowed in, and can get to the right pages.' },
+        { title: 'Structured data', body: 'Schema that states who you are, what you do and where.' },
+        { title: 'Readable content', body: 'Key facts in the page itself, not hidden behind scripts or images.' },
+        { title: 'Speed and technical health', body: 'The basics search engines and AI both expect.' },
+        { title: 'Entity clarity', body: 'Consistent names, details and descriptions across your site and profiles.' },
+      ],
+    },
+  },
+  {
+    slug: 'prompt-demand',
+    name: 'Prompt demand',
+    metaTitle: 'Prompt demand | The AI questions worth being found for | AIEconomy',
+    description: 'Prompt demand shows the size of the AI search opportunity in your market: which questions matter, which are worth focusing on and which name you.',
+    headline: 'Know which questions are worth winning.',
+    intro: 'Keywords told you what people typed. Prompts tell you what they ask. We map the questions in your market, size the opportunity and show you where to focus.',
+    statement: {
+      title: 'Not every prompt is worth chasing.',
+      body: [
+        'We start with the landscape of relevant questions in your market, built from real search data, your site and your competitors. Then we narrow it down to the ones worth your effort.',
+        'Each prompt gets a difficulty rating, like keyword difficulty in SEO, so you can see what is realistic now and what is a longer play.',
+      ],
+    },
+    list: {
+      eyebrow: 'What you get',
+      title: 'Focus, not a long list.',
+      items: [
+        { title: 'The opportunity', body: 'How big the relevant prompt landscape is for your business.' },
+        { title: 'Focus prompts', body: 'The questions with the best mix of demand and achievability.' },
+        { title: 'Prompt difficulty', body: 'How hard each one is to win.' },
+        { title: 'Where you stand', body: 'Which prompts already name you, and which name competitors.' },
+      ],
+    },
+  },
+  {
+    slug: 'prompt-tracking',
+    name: 'Prompt tracking',
+    metaTitle: 'Prompt tracking | Monitor your AI search visibility | AIEconomy',
+    description: 'Ongoing prompt tracking across ChatGPT, Gemini, Claude, Perplexity and Google AI, with monthly reporting on what moved and why.',
+    headline: 'Watch how AI talks about you.',
+    intro: 'AI answers change constantly. Prompt tracking monitors the questions that matter to you, month after month, so you can see the effect of the work and spot problems early.',
+    statement: {
+      title: 'A one-off audit is a snapshot. Tracking is the story.',
+      body: [
+        'We track your chosen prompts across the main AI engines alongside your Google rankings. You see your visibility, your competitors and the sources AI is using, over time.',
+        'Every report comes with what changed, why it probably changed and what to do next.',
+      ],
+    },
+    list: {
+      eyebrow: 'What we track',
+      title: 'The signals that matter.',
+      items: [
+        { title: 'AI search visibility', body: 'How often you are named, engine by engine.' },
+        { title: 'Share of voice', body: 'Your share of mentions against competitors.' },
+        { title: 'Sentiment', body: 'How you are described, and whether it is shifting.' },
+        { title: 'Sources', body: 'New and lost citations that influence the answers.' },
+        { title: 'SEO', body: 'Rankings tracked alongside, because they move together.' },
+      ],
+    },
+  },
+  {
+    slug: 'competitor-visibility',
+    name: 'Competitor visibility',
+    metaTitle: 'Competitor visibility in AI search | AIEconomy',
+    description: 'See which competitors AI recommends in your market, how often, and the sources and content that put them there.',
+    headline: 'Find out why AI picked your competitor.',
+    intro: 'When AI recommends someone else, there is usually a reason: better sources, clearer content, stronger reviews. We show you who is winning your questions, and why.',
+    statement: {
+      title: 'Your real competitors may surprise you.',
+      body: [
+        'The businesses AI names are not always the ones you compete with on Google. Sometimes it is a directory, a marketplace or a business you have never heard of.',
+        'We map the field for your questions and break down what the leaders are doing that you are not.',
+      ],
+    },
+    list: {
+      eyebrow: 'What you see',
+      title: 'Competitive insight you can act on.',
+      items: [
+        { title: 'Who gets named', body: 'The businesses AI recommends for each question.' },
+        { title: 'Share of voice', body: 'How often each competitor appears against you.' },
+        { title: 'Their sources', body: 'The sites and listings that put them in the answer.', href: '/search-visibility/citations' },
+        { title: 'The gap', body: 'The specific things to do to close it.' },
+      ],
+    },
+  },
+  {
+    slug: 'citations',
+    name: 'Citations and digital PR',
+    metaTitle: 'AI citations and digital PR | Get cited by AI | AIEconomy',
+    description: 'Find the sources AI engines cite in your market and earn a place in them through digital PR, listings, reviews and content partnerships.',
+    headline: 'Get seen where AI looks.',
+    intro: 'AI engines lean on a set of trusted sources when they answer: publications, directories, review sites, forums and video. We find the ones that matter in your market and help you earn a place in them.',
+    statement: {
+      title: 'Mentions are the new links.',
+      body: [
+        'In SEO, links built authority. In AI search, credible mentions do much the same job. Being written about in the right places makes you far more likely to be named.',
+        'We rank the sources AI is citing for your questions, then plan how to show up in them, honestly and without shortcuts.',
+      ],
+    },
+    list: {
+      eyebrow: 'How we help',
+      title: 'From sources to strategy.',
+      items: [
+        { title: 'Source ranking', body: 'The sites AI cites most for your questions.' },
+        { title: 'Digital PR', body: 'Stories and expert commentary in the publications that count.' },
+        { title: 'Listings and directories', body: 'Accurate profiles on the platforms AI trusts.' },
+        { title: 'Reviews', body: 'A steady flow of genuine reviews where they matter.' },
+        { title: 'Video and community', body: 'YouTube and community content AI increasingly draws on.' },
+      ],
+    },
+  },
+  {
+    slug: 'ai-content',
+    name: 'Content for AI answers',
+    metaTitle: 'Content for AI search | What to write and where | AIEconomy',
+    description: 'Content built to be found and cited in AI answers: what to write, how to structure it and where to publish it.',
+    headline: 'Write what AI wants to quote.',
+    intro: 'AI engines quote content that answers a question clearly, from a source they trust. We plan and create content that does both, on your site and beyond it.',
+    statement: {
+      title: 'Clear beats clever.',
+      body: [
+        'The content that gets cited is specific, well structured and easy to lift into an answer. It states facts plainly and backs them up.',
+        'We turn your focus prompts into a content plan, write it in your voice, and tell you where each piece should live.',
+      ],
+    },
+    list: {
+      eyebrow: 'What we create',
+      title: 'Content with a job to do.',
+      items: [
+        { title: 'Answer pages', body: 'Pages built around the questions customers ask.' },
+        { title: 'Service and product pages', body: 'Rewritten so machines and people understand them.' },
+        { title: 'Guides and comparisons', body: 'The in-depth content AI likes to reference.' },
+        { title: 'Off-site content', body: 'Articles and posts for the platforms AI cites.', href: '/search-visibility/citations' },
+      ],
+    },
+  },
+  {
+    slug: 'reporting',
+    name: 'Reporting',
+    metaTitle: 'Search visibility reporting | AI answers and SEO in one report | AIEconomy',
+    description: 'Plain-English search visibility reporting that brings AI answers and SEO together, with what changed and what to do next.',
+    headline: 'Reporting you will actually read.',
+    intro: 'No screenshots stitched together, no dashboards only an analyst can follow. One clear report on how you show up in AI answers and in Google, and what to do next.',
+    statement: {
+      title: 'AI and SEO, side by side.',
+      body: [
+        'Search visibility is one picture now. We bring AI answers, rankings and your own Search Console and Analytics data together, so you can see what is working.',
+        'Each report is tailored to who is reading it: the numbers leadership needs, the detail your marketing or technical team needs.',
+      ],
+    },
+    list: {
+      eyebrow: 'In every report',
+      title: 'What you get.',
+      items: [
+        { title: 'Headline visibility', body: 'Where you stand in AI answers and in Google.' },
+        { title: 'What changed', body: 'Movement since last time, and the likely reasons.' },
+        { title: 'Competitors', body: 'How the field is shifting around you.' },
+        { title: 'Next actions', body: 'A short, prioritised list of what to do.' },
+      ],
+    },
+  },
+];
+
+const servicePages: PageData[] = services.map((s) => ({
+  path: `/search-visibility/${s.slug}`,
+  group: 'search',
+  metaTitle: s.metaTitle,
+  description: s.description,
+  eyebrow: s.name,
+  headline: s.headline,
+  intro: s.intro,
+  sections: [
+    { kind: 'statement', eyebrow: 'Why it matters', title: s.statement.title, body: s.statement.body },
+    { kind: 'list', ...s.list },
+    process,
+  ],
+  cta: talk,
+}));
+
 const industryPages: PageData[] = industries.map((i) => ({
   path: `/search-visibility/${i.slug}`,
   group: 'search',
@@ -176,15 +411,20 @@ export const searchPages: PageData[] = [
       process,
       {
         kind: 'list',
-        eyebrow: 'What we work on',
+        eyebrow: 'What we do',
         title: 'Everything that decides whether you are found.',
         items: [
-          { title: 'SEO foundations', body: 'Technical health, site structure, speed and the content search engines need.', href: '/search-visibility/seo' },
+          { title: 'AI search audit', body: 'What AI says about you today, and who it recommends instead.', href: '/search-visibility/ai-search-audit' },
+          { title: 'Site readiness', body: 'Can AI crawlers reach, read and trust your website?', href: '/search-visibility/site-readiness' },
+          { title: 'Prompt demand', body: 'The questions worth being found for in your market.', href: '/search-visibility/prompt-demand' },
+          { title: 'Prompt tracking', body: 'Ongoing monitoring of how AI answers change over time.', href: '/search-visibility/prompt-tracking' },
+          { title: 'Competitor visibility', body: 'Who AI names in your space, and why.', href: '/search-visibility/competitor-visibility' },
+          { title: 'Citations and digital PR', body: 'The sources AI relies on, and how to earn a place in them.', href: '/search-visibility/citations' },
+          { title: 'Content for AI answers', body: 'What to write, and where to publish it.', href: '/search-visibility/ai-content' },
+          { title: 'Reporting', body: 'Plain-English reporting across AI answers and SEO.', href: '/search-visibility/reporting' },
+          { title: 'SEO', body: 'The foundation AI search is built on.', href: '/search-visibility/seo' },
           { title: 'Local search', body: 'Maps, profiles and reviews for businesses with locations.', href: '/search-visibility/local-seo' },
-          { title: 'Ecommerce', body: 'Product and category visibility in search and AI shopping answers.', href: '/search-visibility/ecommerce' },
-          { title: 'AI search (GEO and AEO)', body: 'How AI assistants describe and recommend you, and the sources they rely on.' },
-          { title: 'Structured data', body: 'Schema and clear facts that help machines understand who you are.' },
-          { title: 'Citations and mentions', body: 'The third-party sources AI engines trust, and how to earn a place in them.' },
+          { title: 'Ecommerce', body: 'Product visibility in search and AI shopping answers.', href: '/search-visibility/ecommerce' },
         ],
       },
       {
@@ -292,5 +532,6 @@ export const searchPages: PageData[] = [
     ],
     cta: talk,
   },
+  ...servicePages,
   ...industryPages,
 ];
