@@ -5,11 +5,6 @@ const toolkitProxyUrl = "https://toolkit.rankco.ai";
 const nextConfig: NextConfig = {
   async rewrites() {
     return [
-      // Unlisted client survey (noindex, not in sitemap or nav)
-      {
-        source: "/survey/hwp-brand",
-        destination: "/survey/hwp-brand.html",
-      },
       {
         source: "/toolkit",
         destination: `${toolkitProxyUrl}/`,
