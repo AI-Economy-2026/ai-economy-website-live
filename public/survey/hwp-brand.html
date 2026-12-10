@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HWP Brand Survey</title>
+<meta name="claude:search" content="A private brand survey for Hamilton Wealth Partners' directors, asked one calm question at a time with a progress bar. Covers purpose, values, ideal clients, brand personality, competitors and what success looks like. Styled in the aieconomy.ai brand: white, black and navy, Poppins throughout.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, considered, Apple-clean: aieconomy.ai site system
+   IDEA a quiet one-question-at-a-time interview
+   PICTURE the question itself, large and black, with a navy progress rule
+   COLOUR AND TYPE white and near-black, navy #004AAD accent, Poppins throughout
+   LAYOUT one centred column, frosted white nav like the site, card, back/next row */
+:root{color-scheme:light dark;--teal:#004AAD;--teal2:#003A8C;--bg:light-dark(#f5f5f7,#0b0b0c);--paper:light-dark(#ffffff,#161618);--ink:light-dark(#111111,#f5f5f7);--mute:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#e5e5ea,#2c2c2e);--acc:light-dark(#004AAD,#7FA8F0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;overflow-x:clip}
+h1,h2,.q{font-family:Poppins,-apple-system,sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.12;text-wrap:balance}
+button,input,textarea{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:light-dark(rgba(255,255,255,.9),rgba(11,11,12,.85));-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-bottom:1px solid light-dark(rgba(0,0,0,.05),rgba(255,255,255,.08));color:var(--ink);padding:18px max(5vw,16px) 0}
+.top .in{max-width:760px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.mark{font-size:15px;font-weight:700;letter-spacing:-.025em;color:var(--ink);text-decoration:none}
+.by{font-size:13px;font-weight:500;color:var(--mute)}
+.bar{height:3px;background:var(--line);max-width:760px;margin:16px auto 0;border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .4s}
+</style>
+<header class="top"><div class="in"><a class="mark" href="https://aieconomy.ai" aria-label="AIEconomy home">AIEconomy</a><span class="by">Brand survey for Hamilton Wealth Partners</span></div><div class="bar"><i id="prog"></i></div></header>
+
+<style>
+main{max-width:760px;margin:auto;padding:clamp(24px,5vw,56px) max(5vw,16px) 64px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,4vw,44px);box-shadow:0 20px 44px -30px rgba(0,0,0,.35)}
+.sec{color:var(--acc);font-size:14px;font-weight:600;margin:0 0 10px}
+.q{font-size:clamp(26px,4vw,36px);margin:0 0 10px}
+.help{color:var(--mute);margin:0 0 22px}
+textarea,input[type=text],input[type=email]{width:100%;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:12px;padding:14px 16px;font-size:16px;min-height:48px}
+textarea{min-height:170px;resize:vertical}
+textarea:focus,input:focus,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;min-height:48px}
+.opt input{margin-top:4px;accent-color:var(--teal)}
+.opt small{display:block;color:var(--mute)}
+.opt:has(input:checked){border-color:var(--acc);background:light-dark(#eef3fb,#0f1a2c)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:13px 26px;min-height:48px;cursor:pointer;font-weight:600}
+.go{background:var(--teal);color:#fff}.go:hover{background:var(--teal2)}
+.back{background:transparent;color:var(--mute)}
+.count{color:var(--mute);font-size:14px}
+.err{color:#b3261e;font-size:14px;min-height:20px;margin-top:8px}
+.intro p{margin:0 0 14px}
+.foot{text-align:center;color:var(--mute);font-size:13px;margin-top:22px}
+</style>
+<main>
+ <div class="card" id="card" aria-live="polite"></div>
+ <p class="foot">Your answers save in this browser as you go, so you can come back and finish later.</p>
+</main>
+
+<script>
+{
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxV9LQwv-V_TTkhHjrsFInzhJzagdvMeGTbuIjLGa_oGcbhhQRkIglOXW_2C-8-5COzkQ/exec';
+const ARCH=[['The Sage','Wise, knowledgeable, analytical'],['The Caregiver','Nurturing, compassionate, generous'],['The Ruler','Authoritative, influential, commanding'],['The Hero','Courageous, bold, inspirational'],['The Creator','Imaginative, inventive'],['The Explorer','Independent, pioneering'],['The Magician','Visionary, transformative'],['The Innocent','Optimistic, honest, pure'],['The Everyday Person','Relatable, down to earth'],['The Lover','Warm, passionate, intimate'],['The Jester','Playful, light-hearted'],['The Outlaw','Rebellious, iconoclastic']];
+const Q=[
+{id:'name',sec:'About you',q:'Let’s start with you.',help:'Your name and role, so we can read your answers in context.',t:'text',ph:'e.g. Will Hamilton, CEO',req:1},
+{id:'oneword',sec:'The brand today',q:'In one word, what does HWP stand for today?',help:'Then tell us why you chose that word.',t:'long'},
+{id:'purpose',sec:'The brand today',q:'Why does HWP exist, beyond managing money?',help:'What would your clients lose if you weren’t there?'},
+{id:'vision',sec:'The brand today',q:'Where do you want HWP to be in five to ten years?',help:'Size, reputation, the clients you serve, what people say about you.'},
+{id:'values',sec:'The brand today',q:'Which three to five values guide your decisions?',help:'Your site says People, Quality and Service. Are they still right? What’s missing?'},
+{id:'tagline',sec:'The brand today',q:'“Wealth without values is simply money.” What does it mean to you?',help:'Does it still fit HWP, and would you keep it?'},
+{id:'ideal',sec:'Your clients',q:'Describe your ideal client.',help:'Their situation, family, wealth, complexity, and what keeps them up at night.'},
+{id:'stay',sec:'Your clients',q:'Why do clients stay with HWP?',help:'Your NPS is 83. In your words, what earns that?'},
+{id:'referrals',sec:'Your clients',q:'Where do new clients come from today?',help:'Referrals, accountants, lawyers, family. What do referrers say about you?'},
+{id:'owners',sec:'Your clients',q:'Business owners scored you lowest. What’s behind that?',help:'And what would change it for them?'},
+{id:'person',sec:'Brand personality',q:'If HWP were a person, who would they be?',help:'Age, job, how they dress, how they speak, what they do on the weekend.'},
+{id:'famous',sec:'Brand personality',q:'Which public figure best represents HWP?',help:'Local or global. Why them?'},
+{id:'archetype',sec:'Brand personality',q:'Which archetype is closest to HWP?',help:'Choose one.',t:'one',o:ARCH},
+{id:'emotions',sec:'Brand personality',q:'How should clients feel when they deal with you?',help:'Choose up to three.',t:'many',max:3,o:['Reassured','Understood','Confident','In control','Secure','Respected','Proud','Looked after','Clear'].map(x=>[x])},
+{id:'traits',sec:'Brand personality',q:'Which words best describe HWP?',help:'Choose up to five.',t:'many',max:5,o:['Trusted','Straight talking','Discreet','Expert','Personal','Proactive','Calm','Independent','Rigorous','Warm','Generational','Modern','Established','Global','Grounded'].map(x=>[x])},
+{id:'voice',sec:'Brand personality',q:'Three to five words for how HWP should sound.',help:'Think about emails, the website and how you talk in meetings.'},
+{id:'competitors',sec:'Your market',q:'Who do you compete with, and how do they compete?',help:'Name firms where you can. Where do you win and lose against them?'},
+{id:'reasons',sec:'Your market',q:'What are the top five reasons clients choose HWP?',help:'The reasons you’d give a prospective client across the table.'},
+{id:'favbrand',sec:'Your market',q:'What’s your favourite brand, in any category?',help:'What is it about them that you admire?'},
+{id:'best',sec:'Looking ahead',q:'What does HWP do best?',help:'And why do you think that is?'},
+{id:'more',sec:'Looking ahead',q:'What should HWP do more of, and what should it stop?',help:'Be candid. This stays between us.'},
+{id:'success',sec:'Looking ahead',q:'What does success look like in twelve months?',help:'Clients, enquiries, how the market sees you, how the team feels.'},
+{id:'else',sec:'Looking ahead',q:'Anything else we should know?',help:'Optional. Anything you’d like the brand to say, or never say.'}
+];
+const KEY='hwp-survey-v1';let st={i:-1,a:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.a)st=s}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const card=document.getElementById('card'),prog=document.getElementById('prog');
+function render(){
+ prog.style.width=Math.max(0,(st.i+1)/Q.length*100)+'%';
+ if(st.i<0){card.innerHTML=`<div class="intro"><p class="sec">Brand survey</p><h1 class="q">Thanks for taking the time.</h1><p class="help">Following our kick-off, this goes deeper into how you see HWP: what it stands for, who it serves and where it’s heading. There are ${Q.length} questions and it takes about 20 minutes. There are no wrong answers, and short notes are fine.</p><p class="help">Your answers shape the insights presentation and the messaging we’ll agree together.</p></div><div class="row"><span class="count">About 20 minutes</span><button class="btn go" id="next">Start</button></div>`;}
+ else if(st.i>=Q.length){card.innerHTML=st.sent?`<p class="sec">Done</p><h2 class="q">Thank you.</h2><p class="help">Your answers are with Sarah. She’ll come back with the insights presentation so we can agree the messaging together.</p>`:`<p class="sec">Almost there</p><h2 class="q">Ready to send your answers?</h2><p class="help">You can go back and change anything first.</p><div class="err" id="err"></div><div class="row"><button class="btn back" id="back">Back</button><button class="btn go" id="send">Send to Sarah</button></div>`;}
+ else{const q=Q[st.i],v=st.a[q.id];let f='';
+  if(q.t==='text')f=`<input type="text" id="f" value="${esc(v)}" placeholder="${esc(q.ph||'')}" autocomplete="name">`;
+  else if(q.t==='one'||q.t==='many'){const sel=Array.isArray(v)?v:(v?[v]:[]);f=`<div class="opts">${q.o.map(([n,d])=>`<label class="opt"><input type="${q.t==='one'?'radio':'checkbox'}" name="o" value="${esc(n)}" ${sel.includes(n)?'checked':''}><span>${esc(n)}${d?`<small>${esc(d)}</small>`:''}</span></label>`).join('')}</div><input type="text" id="other" value="${esc(st.a[q.id+'_other'])}" placeholder="Other, or a note" style="margin-top:12px">`;}
+  else f=`<textarea id="f" placeholder="Type your answer">${esc(v)}</textarea>`;
+  card.innerHTML=`<p class="sec">${esc(q.sec)}</p><h2 class="q">${esc(q.q)}</h2><p class="help">${esc(q.help)}</p>${f}<div class="err" id="err"></div><div class="row"><button class="btn back" id="back">Back</button><span class="count">${st.i+1} of ${Q.length}</span><button class="btn go" id="next">Next</button></div>`;
+  const el=card.querySelector('#f,input[name=o]');if(el&&q.t!=='one'&&q.t!=='many')el.focus();
+  card.querySelectorAll('input[name=o]').forEach(b=>b.addEventListener('change',()=>{if(q.max){const on=[...card.querySelectorAll('input[name=o]:checked')];if(on.length>q.max){b.checked=false;card.querySelector('#err').textContent=`Choose up to ${q.max}.`}}}));
+ }
+ bind();
+}
+function grab(){const q=Q[st.i];if(!q)return true;
+ if(q.t==='one'||q.t==='many'){const on=[...card.querySelectorAll('input[name=o]:checked')].map(x=>x.value);st.a[q.id]=q.t==='one'?(on[0]||''):on;st.a[q.id+'_other']=card.querySelector('#other').value.trim();}
+ else st.a[q.id]=card.querySelector('#f').value.trim();
+ save();if(q.req&&!st.a[q.id]){card.querySelector('#err').textContent='Please add your name first.';return false}return true}
+function bind(){
+ const n=card.querySelector('#next'),b=card.querySelector('#back'),s=card.querySelector('#send');
+ if(n)n.onclick=()=>{if(st.i>=0&&!grab())return;st.i++;save();render();window.scrollTo(0,0)};
+ if(b)b.onclick=()=>{if(st.i<Q.length)grab();st.i--;save();render()};
+ if(s)s.onclick=async()=>{s.disabled=true;s.textContent='Sending…';const err=card.querySelector('#err');
+  const payload={submittedAt:new Date().toString(),answers:st.a,questions:Object.fromEntries(Q.map(q=>[q.id,q.q]))};
+  if(window.google&&google.script&&google.script.run){google.script.run.withSuccessHandler(()=>{st.sent=true;save();render()}).withFailureHandler(()=>{s.disabled=false;s.textContent='Send to Sarah';err.textContent='That didn\u2019t send. Please try again. Your answers are saved.'}).saveResponse(JSON.stringify(payload));return;}
+  try{if(ENDPOINT.startsWith('PASTE'))throw new Error('preview');
+   await fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)});
+   st.sent=true;save();render();}
+  catch(e){s.disabled=false;s.textContent='Send to Sarah';err.textContent=e.message==='preview'?'This is the preview copy, so answers aren’t sent from here.':'That didn’t send. Please check your connection and try again. Your answers are saved.'}};
+ card.onkeydown=e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();n&&n.click()}};
+}
+render();
+}
+</script>
+</body>
+</html>
