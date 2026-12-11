@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage 1</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, considered, Apple-clean: aieconomy.ai site system
+   IDEA a quiet one-question-at-a-time interview
+   PICTURE the question itself, large and black, with a navy progress rule
+   COLOUR AND TYPE white and near-black, navy #004AAD accent, Poppins throughout
+   LAYOUT one centred column, black header with the white AI ECONOMY logo, card, back/next row */
+:root{color-scheme:light dark;--teal:#004AAD;--teal2:#003A8C;--bg:light-dark(#f5f5f7,#0b0b0c);--paper:light-dark(#ffffff,#161618);--ink:light-dark(#111111,#f5f5f7);--mute:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#e5e5ea,#2c2c2e);--acc:light-dark(#004AAD,#7FA8F0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;overflow-x:clip}
+h1,h2,.q{font-family:Poppins,-apple-system,sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.12;text-wrap:balance}
+button,input,textarea{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:#000;color:#fff;padding:20px max(5vw,16px) 0}
+.top .in{max-width:760px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.mark{font-size:15px;font-weight:700;letter-spacing:-.025em;color:var(--ink);text-decoration:none}
+.mark{display:inline-flex;align-items:center;line-height:0}.mark .logo{height:18px;width:auto}
+.by{font-size:13px;font-weight:500;color:rgba(255,255,255,.72)}
+.bar{height:3px;background:rgba(255,255,255,.2);max-width:760px;margin:16px auto 0;border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#fff;transition:width .4s}
+</style>
+<header class="top"><div class="in"><a class="mark" href="https://aieconomy.ai"><svg class="logo" role="img" aria-label="AI Economy" width="151" height="18" viewBox="0 0 301 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M289.474 34.76H286.306V20.372L275.306 1.452H278.826L287.758 17.072C287.876 17.248 287.949 17.5267 287.978 17.908C288.008 17.5853 288.096 17.3067 288.242 17.072L297.218 1.452H300.694L289.474 20.372V34.76Z" fill="white"/>
+<path d="M272.764 34.76H269.464L267.308 11.704C267.308 11.616 267.294 11.3813 267.264 11C267.264 10.5893 267.264 10.3547 267.264 10.296C267.264 10.3253 267.191 10.516 267.044 10.868C266.898 11.22 266.795 11.4253 266.736 11.484L254.284 35.948L241.788 11.484C241.583 11.132 241.407 10.7213 241.26 10.252C241.319 10.78 241.304 11.264 241.216 11.704L239.104 34.76H235.804L239.456 0.528L253.668 27.72C254.05 28.4533 254.27 28.996 254.328 29.348C254.416 28.908 254.622 28.3653 254.944 27.72L269.112 0.528L272.764 34.76Z" fill="white"/>
+<path d="M230.731 18.26C230.731 22.9827 229.001 27.016 225.539 30.36C222.107 33.6747 217.986 35.332 213.175 35.332C208.218 35.332 204.023 33.66 200.591 30.316C197.159 26.972 195.443 22.9093 195.443 18.128C195.443 13.3173 197.159 9.24 200.591 5.896C204.053 2.52267 208.247 0.836002 213.175 0.836002C218.133 0.836002 222.298 2.49334 225.671 5.808C229.045 9.12267 230.731 13.2733 230.731 18.26ZM227.387 18.216C227.387 14.08 226.009 10.6333 223.251 7.876C220.494 5.11867 217.135 3.74 213.175 3.74C209.157 3.74 205.754 5.104 202.967 7.832C200.181 10.5307 198.787 13.904 198.787 17.952C198.787 21.8533 200.166 25.256 202.923 28.16C205.681 31.064 208.995 32.516 212.867 32.516C216.974 32.516 220.421 31.152 223.207 28.424C225.994 25.6667 227.387 22.264 227.387 18.216Z" fill="white"/>
+<path d="M188.817 35.86L163.297 8.756L163.341 34.76H160.173V0.616001L185.693 27.808V1.452H188.861L188.817 35.86Z" fill="white"/>
+<path d="M153.516 18.26C153.516 22.9827 151.786 27.016 148.324 30.36C144.892 33.6747 140.771 35.332 135.96 35.332C131.003 35.332 126.808 33.66 123.376 30.316C119.944 26.972 118.228 22.9093 118.228 18.128C118.228 13.3173 119.944 9.24 123.376 5.896C126.838 2.52267 131.032 0.836002 135.96 0.836002C140.918 0.836002 145.083 2.49334 148.456 5.808C151.83 9.12267 153.516 13.2733 153.516 18.26ZM150.172 18.216C150.172 14.08 148.794 10.6333 146.036 7.876C143.279 5.11867 139.92 3.74 135.96 3.74C131.942 3.74 128.539 5.104 125.752 7.832C122.966 10.5307 121.572 13.904 121.572 17.952C121.572 21.8533 122.951 25.256 125.708 28.16C128.466 31.064 131.78 32.516 135.652 32.516C139.759 32.516 143.206 31.152 145.992 28.424C148.779 25.6667 150.172 22.264 150.172 18.216Z" fill="white"/>
+<path d="M112.639 29.084L114.135 31.196C111.055 33.9533 107.315 35.332 102.915 35.332C97.8994 35.332 93.7047 33.66 90.3314 30.316C86.958 26.972 85.2714 22.9093 85.2714 18.128C85.2714 13.3173 86.9287 9.24 90.2434 5.896C93.5874 2.52267 97.7674 0.836002 102.783 0.836002C107.242 0.836002 110.997 2.27334 114.047 5.148L112.287 7.436C109.882 4.972 106.597 3.74 102.431 3.74C98.4714 3.74 95.1714 5.104 92.5314 7.832C89.9207 10.56 88.6154 14.0653 88.6154 18.348C88.6154 22.308 90.0087 25.6667 92.7954 28.424C95.6114 31.152 98.9994 32.516 102.959 32.516C107.007 32.516 110.234 31.372 112.639 29.084Z" fill="white"/>
+<path d="M81.4633 34.716H62.7633V1.496H80.0553V4.312H65.9313V15.488H77.2833V18.348H65.9313V31.9H81.4633V34.716Z" fill="white"/>
+<path d="M44.2417 34.76H37.9937V1.452H44.2417V34.76Z" fill="white"/>
+<path d="M35.144 34.76H28.148L25.244 28.644H10.152L7.24797 34.76H0.339966L17.72 0L35.144 34.76ZM22.736 23.408L17.676 12.848L12.704 23.408H22.736Z" fill="white"/>
+</svg></a></div><div class="bar"><i id="prog"></i></div></header>
+
+<style>
+main{max-width:760px;margin:auto;padding:clamp(24px,5vw,56px) max(5vw,16px) 64px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,4vw,44px);box-shadow:0 20px 44px -30px rgba(0,0,0,.35)}
+.sec{color:var(--acc);font-size:14px;font-weight:600;margin:0 0 10px}
+.q{font-size:clamp(26px,4vw,36px);margin:0 0 10px}
+.help{color:var(--mute);margin:0 0 22px}
+textarea,input[type=text],input[type=email]{width:100%;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:12px;padding:14px 16px;font-size:16px;min-height:48px}
+textarea{min-height:170px;resize:vertical}
+textarea:focus,input:focus,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;min-height:48px}
+.opt input{margin-top:4px;accent-color:var(--teal)}
+.opt small{display:block;color:var(--mute)}
+.opt:has(input:checked){border-color:var(--acc);background:light-dark(#eef3fb,#0f1a2c)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:13px 26px;min-height:48px;cursor:pointer;font-weight:600}
+.go{background:var(--teal);color:#fff}.go:hover{background:var(--teal2)}
+.back{background:transparent;color:var(--mute)}
+.count{color:var(--mute);font-size:14px}
+.why{display:block;font-weight:600;margin:20px 0 8px}
+.claims{border-left:3px solid var(--acc);padding:4px 0 4px 18px;margin:6px 0 4px}.claims p{font-size:clamp(20px,3vw,26px);font-weight:600;letter-spacing:-.015em;margin:6px 0}
+.fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}.fld span{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+.err{color:#b3261e;font-size:14px;min-height:20px;margin-top:8px}
+.intro p{margin:0 0 14px}
+.foot{text-align:center;color:var(--mute);font-size:13px;margin-top:22px}.foot a{color:var(--acc)}
+</style>
+<main>
+ <div class="card" id="card" aria-live="polite"></div>
+ <p class="foot">Your answers save in this browser as you go, so you can come back and finish later. <a href="#" id="restart">Start again</a></p>
+</main>
+
+<script>
+{
+const API='https://script.google.com/macros/s/AKfycbxV9LQwv-V_TTkhHjrsFInzhJzagdvMeGTbuIjLGa_oGcbhhQRkIglOXW_2C-8-5COzkQ/exec';
+const call=(action,data)=>fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({action},data)),referrerPolicy:'no-referrer',cache:'no-store'}).then(r=>r.json());
+let Q=[];
+let NQ=0;let CODE='';try{CODE=sessionStorage.getItem('s1c')||''}catch(e){}const KEY='stage1-v1';let st={i:-1,a:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.a)st=s}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const card=document.getElementById('card'),prog=document.getElementById('prog');
+function gate(msg){prog.style.width='0%';card.innerHTML=`<p class="sec">Stage 1</p><h1 class="q">Enter your access code</h1><p class="help">You'll find it in the email from Sarah.</p><input type="text" id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" style="max-width:320px" placeholder="Access code"><div class="err" id="err">${esc(msg||'')}</div><div class="row"><span></span><button class="btn go" id="unlock">Continue</button></div>`;
+ const b=card.querySelector('#unlock'),f=card.querySelector('#code');f.focus();
+ const go=()=>{const c=f.value.trim().toUpperCase();if(!c)return;b.disabled=true;b.textContent='Checking…';
+  call('questions',{code:c}).then(r=>{if(r&&r.ok){CODE=c;try{sessionStorage.setItem('s1c',c)}catch(e){}Q=r.q;NQ=Q.filter(x=>x.t!=='note').length;render()}else gate(r&&r.expired?'This code has expired. Please contact Sarah.':'That code isn’t right. Please check it and try again.')}).catch(()=>gate('Something went wrong. Please try again.'))};
+ b.onclick=go;f.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();go()}};}
+function render(){
+ if(!Q.length){gate();return}
+ prog.style.width=Math.max(0,(st.i+1)/Q.length*100)+'%';
+ if(st.i<0){card.innerHTML=`<div class="intro"><p class="sec">Journey begins</p><h1 class="q">Thanks for taking the time.</h1><p class="help">We are looking to unpack how you see the business and your service: what it stands for and where it is heading. There are ${NQ} questions and it takes about 25 minutes. There are no wrong answers, and short notes are fine.</p><p class="help">Your responses help to shape the foundations of the company moving forwards.</p></div><div class="row"><span></span><button class="btn go" id="next">Let’s go</button></div>`;}
+ else if(st.i>=Q.length){card.innerHTML=st.sent?`<p class="sec">Done</p><h2 class="q">Thank you.</h2><p class="help">Your answers are with Sarah. She’ll come back with the insights presentation so we can agree the messaging together.</p>`:`<p class="sec">Almost there</p><h2 class="q">Ready to send your answers?</h2><p class="help">You can go back and change anything first.</p><div class="err" id="err"></div><div class="row"><button class="btn back" id="back">Back</button><button class="btn go" id="send">Send</button></div>`;}
+ else{const q=Q[st.i],v=st.a[q.id];let f='';
+  if(q.t==='note')f=`<div class="claims">${q.lines.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`;
+  else if(q.t==='fields')f=`<div class="fields">${q.f.map(([k,lab,ph])=>`<label class="fld"><span>${esc(lab)}</span><input type="text" data-k="${k}" value="${esc(st.a[q.id+'_'+k])}" placeholder="${esc(ph)}"></label>`).join('')}</div>`;
+  else if(q.t==='two')f=`<label class="why" for="f" style="margin-top:0">${esc(q.l[0])}</label>${q.k==='_why'?`<input type="text" id="f" value="${esc(v)}" placeholder="${esc(q.p[0])}" autocomplete="off">`:`<textarea id="f" placeholder="${esc((q.p||['What you do personally'])[0])}">${esc(v)}</textarea>`}<label class="why" for="f2">${esc(q.l[1])}</label><textarea id="f2" placeholder="${esc((q.p||[,'How the business does as a whole'])[1])}">${esc(st.a[q.id+(q.k||'_business')])}</textarea>`;
+  else if(q.t==='word')f=`<input type="text" id="f" value="${esc(v)}" placeholder="One word" maxlength="40" autocomplete="off" style="max-width:320px"><label class="why" for="why">Why that word?</label><textarea id="why" placeholder="Tell us why">${esc(st.a[q.id+'_why'])}</textarea>`;
+  else if(q.t==='text')f=`<input type="text" id="f" value="${esc(v)}" placeholder="${esc(q.ph||'')}" autocomplete="name">`;
+  else if(q.t==='one'||q.t==='many'){const sel=Array.isArray(v)?v:(v?[v]:[]);f=`<div class="opts">${q.o.map(([n,d])=>`<label class="opt"><input type="${q.t==='one'?'radio':'checkbox'}" name="o" value="${esc(n)}" ${sel.includes(n)?'checked':''}><span>${esc(n)}${d?`<small>${esc(d)}</small>`:''}</span></label>`).join('')}</div><input type="text" id="other" value="${esc(st.a[q.id+'_other'])}" placeholder="Other, or a note" style="margin-top:12px">`;}
+  else f=`<textarea id="f" placeholder="Type your answer">${esc(v)}</textarea>`;
+  card.innerHTML=`<h2 class="q">${esc(q.q)}</h2><p class="help">${esc(q.help)}</p>${f}<div class="err" id="err"></div><div class="row"><button class="btn back" id="back">Back</button><span class="count">${q.t==='note'?'':`${Q.slice(0,st.i+1).filter(x=>x.t!=='note').length} of ${NQ}`}</span><button class="btn go" id="next">Next</button></div>`;
+  const el=card.querySelector('#f,input[name=o]');if(el&&q.t!=='one'&&q.t!=='many')el.focus();
+  card.querySelectorAll('input[name=o]').forEach(b=>b.addEventListener('change',()=>{if(q.max){const on=[...card.querySelectorAll('input[name=o]:checked')];if(on.length>q.max){b.checked=false;card.querySelector('#err').textContent=`Choose up to ${q.max}.`}}}));
+ }
+ bind();
+}
+function grab(){const q=Q[st.i];if(!q||q.t==='note')return true;
+ if(q.t==='fields'){card.querySelectorAll('.fld input').forEach(x=>st.a[q.id+'_'+x.dataset.k]=x.value.trim());save();return true;}
+ if(q.t==='one'||q.t==='many'){const on=[...card.querySelectorAll('input[name=o]:checked')].map(x=>x.value);st.a[q.id]=q.t==='one'?(on[0]||''):on;st.a[q.id+'_other']=card.querySelector('#other').value.trim();}
+ else{st.a[q.id]=card.querySelector('#f').value.trim();if(q.t==='word')st.a[q.id+'_why']=card.querySelector('#why').value.trim();if(q.t==='two')st.a[q.id+(q.k||'_business')]=card.querySelector('#f2').value.trim();}
+ save();if(q.req&&!st.a[q.id]){card.querySelector('#err').textContent='Please add your name first.';return false}return true}
+function bind(){
+ const n=card.querySelector('#next'),b=card.querySelector('#back'),s=card.querySelector('#send');
+ if(n)n.onclick=()=>{if(st.i>=0&&!grab())return;st.i++;save();render();window.scrollTo(0,0)};
+ if(b)b.onclick=()=>{if(st.i<Q.length)grab();st.i--;save();render()};
+ if(s)s.onclick=async()=>{s.disabled=true;s.textContent='Sending…';const err=card.querySelector('#err');
+  const sc={};Q.filter(q=>q.id.startsWith('arch')).forEach(q=>{const m=(q.o.find(x=>x[0]===st.a[q.id])||[])[2];if(m)sc[m]=(sc[m]||0)+1});
+  const payload={submittedAt:new Date().toString(),answers:st.a,archetypeScores:sc,questions:Object.fromEntries(Q.map(q=>[q.id,q.q]))};
+  call('save',{code:CODE,json:JSON.stringify(payload)}).then(r=>{if(!r||r.ok===false){s.disabled=false;s.textContent='Send';err.textContent=r&&r.expired?'This code has expired. Please contact Sarah.':'That didn’t send. Please try again. Your answers are saved.';return}st.sent=true;st.a={};save();try{sessionStorage.removeItem('s1c')}catch(e){}render()}).catch(()=>{s.disabled=false;s.textContent='Send';err.textContent='That didn’t send. Please check your connection and try again. Your answers are saved.'});};
+ card.onkeydown=e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();n&&n.click()}};
+}
+document.getElementById('restart').onclick=e=>{e.preventDefault();st={i:-1,a:{}};save();render();window.scrollTo(0,0)};
+if(CODE){call('questions',{code:CODE}).then(r=>{if(r&&r.ok){Q=r.q;NQ=Q.filter(x=>x.t!=='note').length;render()}else{CODE='';gate()}}).catch(()=>gate())}else gate();
+}
+</script>
+</body>
+</html>
