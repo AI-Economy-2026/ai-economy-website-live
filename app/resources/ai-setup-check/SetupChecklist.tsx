@@ -102,6 +102,18 @@ Then give me a tracker table: site, removal link, date sent, how they confirm, d
         prompt: `Before I let an AI agent watch my screen, list everything visible in this screenshot that a stranger could use or learn from: names, faces, emails, numbers, file names, open apps, notifications, and anything about my work or plans. Rank them from most to least risky, one line each. Then tell me the 3 things I should close or hide first. Keep it under 150 words.`,
       },
       {
+        id: 'p-connectors',
+        title: 'Check Your Settings & Connectors',
+        body: 'Connectors (also called MCP servers) let AI read and act in your apps: email, calendar, drive, CRM. Go through Settings in every AI tool you use. Remove connectors you no longer use, only add ones from sources you trust, and turn off "send" or "delete" permissions you do not need.',
+        prompt: `I want to review the AI tools and connectors I have set up. For each tool I list below, tell me:
+1. Where to find its settings for connectors or connected apps, data training and memory.
+2. What each connector can do once connected: read only, or also send, edit or delete.
+3. Which ones I should remove or restrict if I am not using them every week.
+
+My tools and connectors: [list them, e.g. ChatGPT with Gmail and Google Drive, Claude with Slack and Notion]
+Keep it to a checklist I can work through in 15 minutes.`,
+      },
+      {
         id: 'p-accounts',
         title: 'Lock Down Your Accounts',
         body: 'Turn on passkeys or two-step sign-in for your email first, as it resets everything else. Turn off keyboard sounds in public and never type a PIN on camera.',
@@ -164,6 +176,29 @@ Rank what you find by risk. For each one, tell me in plain English:
         id: 'b-crawlers',
         title: 'Decide on AI Crawlers',
         body: 'Blocking AI crawlers keeps your content out of AI tools, but also keeps your business out of AI answers. If you want to be found and recommended by AI, let them in. Block them only if your content is the product you sell.',
+      },
+    ],
+  },
+  {
+    id: 'basics',
+    label: 'Basics',
+    title: 'The Basics',
+    intro: 'Ten minutes. The simple fixes that stop most attacks, AI or not.',
+    items: [
+      {
+        id: 'x-updates',
+        title: 'Turn On Auto-Updates',
+        body: 'Old software is how attackers get in. If a device is too old to update, replace it.',
+      },
+      {
+        id: 'x-commands',
+        title: 'Never Paste Commands From a Website',
+        body: 'If a site, email or chat tells you to paste something into Terminal or PowerShell to "fix" or "verify" something, close it. It is a classic trap, and AI agents can be tricked the same way.',
+      },
+      {
+        id: 'x-router',
+        title: 'Check Your Router',
+        body: 'If it no longer gets updates, replace it. Change the default admin password and turn off remote access you do not use.',
       },
     ],
   },
