@@ -104,7 +104,7 @@ Then give me a tracker table: site, removal link, date sent, how they confirm, d
       {
         id: 'p-connectors',
         title: 'Check Your Settings & Connectors',
-        body: 'Connectors (also called MCP servers) let AI read and act in your apps: email, calendar, drive, CRM. Go through Settings in every AI tool you use. Remove connectors you no longer use, only add ones from sources you trust, and turn off "send" or "delete" permissions you do not need.',
+        body: 'Connectors (also called MCP servers) let AI read and act in your apps: email, calendar, drive, CRM. Go through Settings in every AI tool you use. Remove connectors you no longer use. Fake plugins posing as well-known apps like Gmail have been found, so only add ones from the official publisher, and turn off "send" or "delete" permissions you do not need.',
         prompt: `I want to review the AI tools and connectors I have set up. For each tool I list below, tell me:
 1. Where to find its settings for connectors or connected apps, data training and memory.
 2. What each connector can do once connected: read only, or also send, edit or delete.
@@ -171,6 +171,26 @@ Rank what you find by risk. For each one, tell me in plain English:
 1. What the problem is.
 2. What could happen if someone found it.
 3. What to fix first.`,
+      },
+      {
+        id: 'b-agents',
+        title: 'Give Every AI Agent a Job, a Checker & an Off Switch',
+        body: 'For each AI tool or agent you run, write one line: what it is allowed to do, who checks its work, how to switch it off and what it costs each month.',
+      },
+      {
+        id: 'b-records',
+        title: 'Treat Prompts as Records',
+        body: 'Prompts and AI outputs can be requested in disputes, just like emails. Agree what client data may go in, and how chats are kept or deleted.',
+      },
+      {
+        id: 'b-privacy',
+        title: 'Update Your Privacy Policy (Australia)',
+        body: 'From 10 December 2026, businesses covered by the Privacy Act must say in their privacy policy when software, including AI, makes or helps make decisions that significantly affect people. Get a lawyer to check your wording.',
+        prompt: `List every tool my business uses that scores, sorts, ranks, recommends or decides anything about customers, staff or applicants, using personal information.
+
+Our tools: [list them, e.g. CRM lead scoring, recruitment software, credit checks, chatbots]
+
+For each, tell me: what decision it makes or informs, what personal information it uses, and whether a person reviews the result. Then draft a plain-English privacy policy section that covers these uses, for my lawyer to review.`,
       },
       {
         id: 'b-crawlers',
