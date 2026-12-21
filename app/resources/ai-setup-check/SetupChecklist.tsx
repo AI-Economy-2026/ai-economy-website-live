@@ -200,6 +200,39 @@ For each, tell me: what decision it makes or informs, what personal information 
     ],
   },
   {
+    id: 'phone',
+    label: 'Phone',
+    title: 'Your Phone',
+    intro: 'Fifteen minutes. iPhone paths shown; Android has the same controls under Settings, Security & privacy.',
+    items: [
+      {
+        id: 'ph-livelisten',
+        title: 'Check Live Listen',
+        body: 'Settings, Accessibility, Audio & Visual, Live Listen: turn Remote Control off if you do not use it. It is a hearing feature, not spyware, but a phone left nearby with it running can pass on what is said in the room.',
+      },
+      {
+        id: 'ph-mic',
+        title: 'Review Microphone & Camera Access',
+        body: 'Settings, Privacy & Security, Microphone (then Camera). Switch off any app that does not need it. Turn on App Privacy Report to see which apps actually use them.',
+      },
+      {
+        id: 'ph-tracking',
+        title: 'Stop App Tracking & Trim Location',
+        body: 'Privacy & Security, Tracking: turn off "Allow Apps to Request to Track". Then Location Services: set most apps to "While Using" or "Never".',
+      },
+      {
+        id: 'ph-assistant',
+        title: 'Turn Off Voice Assistants You Do Not Use',
+        body: 'If you never say "Hey Siri" or "Hey Google", switch off listening for it, and stop the assistant working from the lock screen.',
+      },
+      {
+        id: 'ph-devices',
+        title: 'Check Which Devices Are Signed In',
+        body: 'In your Apple Account or Google Account, review the list of signed-in devices and remove any you do not recognise or no longer own.',
+      },
+    ],
+  },
+  {
     id: 'basics',
     label: 'Basics',
     title: 'The Basics',
